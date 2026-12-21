@@ -12,7 +12,7 @@ Repositories collected on 2026-12-21 for video work with Muse.
 
 ## Claude skills
 
-- [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) - Large collection of Claude skills (business, engineering, marketing, product, finance and more), added 2026-12-21. Forked to [faezianuar/Claude-Skills](https://github.com/faezianuar/Claude-Skills) on 2026-12-21 and verified accessible through Muse. Its skills are not installed in Muse yet; pick specific skills to adapt as needed.
+- [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) - Large collection of Claude skills (business, engineering, marketing, product, finance and more), added 2026-12-21. Forked to [faezianuar/Claude-Skills](https://github.com/faezianuar/Claude-Skills) on 2026-12-21 and verified accessible through Muse. All 411 skills were installed into Muse custom-skills on 2026-12-21 at the owner's request (searchable on demand, not loaded in every prompt; bundled scripts copied but not run during install).
 
 ## Tools
 
