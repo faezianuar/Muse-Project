@@ -12,7 +12,7 @@ Repositories collected on 2026-12-21 for video work with Muse.
 
 ## Claude skills
 
-- [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) - Large collection of Claude skills (business, engineering, marketing, product, finance and more), added 2026-12-21. Fork pending: Muse cannot fork through the GitHub App (403), so fork it from the GitHub website: [Fork borghei/Claude-Skills](https://github.com/borghei/Claude-Skills/fork). After forking it will be at faezianuar/Claude-Skills.
+- [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) - Large collection of Claude skills (business, engineering, marketing, product, finance and more), added 2026-12-21. Forked to [faezianuar/Claude-Skills](https://github.com/faezianuar/Claude-Skills) on 2026-12-21 and verified accessible through Muse. Its skills are not installed in Muse yet; pick specific skills to adapt as needed.
 
 ## Tools
 
@@ -25,7 +25,7 @@ Repositories collected on 2026-12-21 for video work with Muse.
 
 ## Forks in this account
 
-All 8 repositories above were forked to faezianuar on 2026-12-21 and verified accessible through Muse.
+All 9 repositories above were forked to faezianuar on 2026-12-21 and verified accessible through Muse.
 
 - [faezianuar/muse-agent-operations-kit](https://github.com/faezianuar/muse-agent-operations-kit)
 - [faezianuar/muse-video-prompt-skill](https://github.com/faezianuar/muse-video-prompt-skill)
@@ -35,3 +35,4 @@ All 8 repositories above were forked to faezianuar on 2026-12-21 and verified ac
 - [faezianuar/whisperX](https://github.com/faezianuar/whisperX)
 - [faezianuar/muse4ai](https://github.com/faezianuar/muse4ai)
 - [faezianuar/muse-video-prompts](https://github.com/faezianuar/muse-video-prompts)
+- [faezianuar/Claude-Skills](https://github.com/faezianuar/Claude-Skills)
