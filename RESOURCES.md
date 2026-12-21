@@ -18,3 +18,16 @@ Repositories collected on 2026-12-21 for video work with Muse.
 ## Desktop app (not installed)
 
 - [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) - Third-party desktop app (Windows, experimental Linux) that gives Muse accounts persistent AI employees over MCP, REST or CLI. Not affiliated with Meta. Review carefully before signing any account into it.
+
+## Fork links
+
+The Muse GitHub App cannot fork repositories (403, resource not accessible by integration), so fork each one from the GitHub website while signed in as faezianuar. Open a link, then press Create fork.
+
+- [Fork muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit/fork)
+- [Fork muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill/fork)
+- [Fork muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill/fork)
+- [Fork Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film/fork)
+- [Fork FFmpeg](https://github.com/FFmpeg/FFmpeg/fork)
+- [Fork whisperX](https://github.com/m-bain/whisperX/fork)
+- [Fork muse4ai](https://github.com/andrew-babo/muse4ai/fork)
+- [Fork muse-video-prompts](https://github.com/apimodels/muse-video-prompts/fork)
