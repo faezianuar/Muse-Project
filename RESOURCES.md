@@ -10,6 +10,10 @@ Repositories collected on 2026-12-21 for video work with Muse.
 - [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) - 204 Muse Video prompts collected from X, each credited to its creator.
 - [Chisiki1/muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit) - Adoption kit for operating a personal AI agent over time, with verification discipline and lifecycle management.
 
+## Claude skills
+
+- [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) - Large collection of Claude skills (business, engineering, marketing, product, finance and more), added 2026-12-21. Fork pending: Muse cannot fork through the GitHub App (403), so fork it from the GitHub website: [Fork borghei/Claude-Skills](https://github.com/borghei/Claude-Skills/fork). After forking it will be at faezianuar/Claude-Skills.
+
 ## Tools
 
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) - Audio and video processing. Already installed in Muse (ffmpeg 9.1), used for stitching, captions and verification.
